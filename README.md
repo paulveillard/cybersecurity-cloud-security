@@ -237,6 +237,7 @@ Native security products offered by the major cloud platforms (AWS, GCP, Azure)
 # Open Source Projects
 - [Altimeter](https://github.com/tableau/altimeter)
 - [AWS Firewall Factory](https://github.com/globaldatanet/aws-firewall-factory)
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, orchestrating 80+ offensive tools as an MCP host with proof of exploitation and a local privacy gateway (the LLM never sees real IPs or credentials).
 - [BloodHound](https://github.com/BloodHoundAD/BloodHound)
 - [Cartography](https://github.com/lyft/cartography)
 - [Chainloop](https://github.com/chainloop-dev/chainloop)
